@@ -17,7 +17,14 @@ The three die buttons represent the player winning or losing a game. Click once 
 <br/><br/><br/>
 <img src="https://github.com/iammoonman/cera-roe/blob/main/lavafume/next.png?raw=true" width="100">  
 
-In the final row of the UI, there are additional functions hidden from view. Cycle through them by clicking the arrow buttons. There's a button to flip a coin, another to roll a d6, and one more to roll a d20. The result will be posted in the chat window.  
+In the final row of the UI, there are additional functions hidden from view. Cycle through them by clicking the arrow buttons. There's a button to flip a coin, another to roll a d6, and one more to roll a d20. The result will be posted in the chat window. 
+<br/><br/><br/>
+<img src="https://github.com/iammoonman/cera-roe/blob/main/lavafume/mnrc.png?raw=true" width="100">  
+ 
+Also in the final row of the UI, there's a button to indicate monarch status. The button works like the three die buttons, being set by clicking and unset by clicking again.
+<br/><br/><br/>
+<img src="https://github.com/iammoonman/cera-roe/blob/main/lavafume/sun.png?raw=true" width="100">  
+Also in the final row of the UI, this button indicates day/night state. If the button is unset, click it to set it to day, where it will be highlighted yellow. If the button is day, click it to highlight red, indicating night. If the button is night, click it to highlight yellow. To unset the button, right click it.
 
 ## Turn Counter
 
